@@ -1,6 +1,6 @@
 <div align="center">
 
-# Nour Salama
+# Noureldeen Salama
 
 **Founder & Full-Stack Developer · Flutter · AI Products · SaaS**
 
