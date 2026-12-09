@@ -6,6 +6,7 @@
 
 I design, build and ship complete products: mobile apps, backends, admin panels and landing pages. Solo, end to end.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-noursalama.me-c8a96a?style=flat-square&labelColor=17130f)](https://noursalama.me)
 [![Email](https://img.shields.io/badge/Email-noureldeensalama2008%40gmail.com-1f2937?style=flat-square&logo=gmail&logoColor=white)](mailto:noureldeensalama2008@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-noureldeensalama-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/noureldeensalama)
 [![FounderDive](https://img.shields.io/badge/Founder%20of-FounderDive-10b981?style=flat-square)](https://founderdive.com)
