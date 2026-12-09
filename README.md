@@ -1,135 +1,146 @@
 <div align="center">
 
-# Noureldeen Salama
+# Noureldeen (Nour) Salama
 
-**Founder & Full-Stack Developer · Flutter · AI Products · SaaS**
+**AI Software Developer • Founder** · Cairo, Egypt
 
-I design, build and ship complete products: mobile apps, backends, admin panels and landing pages. Solo, end to end.
+Solving real people's problems with software.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-noursalama.me-c8a96a?style=flat-square&labelColor=17130f)](https://noursalama.me)
-[![Email](https://img.shields.io/badge/Email-noureldeensalama2008%40gmail.com-1f2937?style=flat-square&logo=gmail&logoColor=white)](mailto:noureldeensalama2008@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-noursalama.me-c8a96a?style=flat-square)](https://noursalama.me)
+[![Email](https://img.shields.io/badge/Email-noureldeensalama2008%40gmail.com-17130f?style=flat-square&logo=gmail&logoColor=white)](mailto:noureldeensalama2008@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-noureldeensalama-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/noureldeensalama)
-[![FounderDive](https://img.shields.io/badge/Founder%20of-FounderDive-10b981?style=flat-square)](https://founderdive.com)
+[![X](https://img.shields.io/badge/X-%40n0ur_salama-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/n0ur_salama)
+
+**5+** years building software · **13** products built · **4** platforms: iOS, Android, macOS, web
 
 </div>
 
 ---
 
-## What I deliver
+## The lineup
 
-- **Mobile apps (iOS + Android)** in Flutter: Clean Architecture, BLoC/Riverpod, released to the App Store and Google Play
-- **SaaS and AI products**: concept to live launch, including LLM-powered agents, scraping/lead engines and subscription billing
-- **Backends and admin panels**: FastAPI, Supabase/PostgreSQL, Firebase
-- **Landing pages and branding**: every product below ships with its own marketing site and visual identity
-- **Automation and integrations**: n8n workflows, Chrome extensions (MV3), third-party API integration
+Ranked best first. Every story in full, plus a pixel arcade version, at **[noursalama.me](https://noursalama.me)**.
 
-Based in Cairo, Egypt. Working remotely with clients worldwide.
+### 1. Nyles · My own JARVIS.
+`Daily Driver` · Solo · Mac app, iPhone + Watch apps, agent · 2026
 
----
+Runs my day across Mac, iPhone and Watch. Never sends, posts or pays without my OK.
 
-## Featured work
+**11,700+** automated tests in 4 languages · **2,394** commits since September · **100%** on-device voice: Whisper in, Piper out · **0** sends, posts or payments without my OK
 
-### FounderDive: AI marketing agent for founders
-**Live: [founderdive.com](https://founderdive.com)** · Founder, designed and built solo (product, UI/UX, branding, implementation)
+> There is an open-source version of Nyles: Personal Agent on GitHub. 3,000+ tests, 24/24 safety evals, Apache-2.0.
 
-- **Deeper**: lead-finding engine that searches Reddit, X, Product Hunt and other platforms, then uses an LLM layer to reduce 500+ raw posts per run to 10-20 leads matched to the product
-- **Deep Dive**: market validation on live Reddit and X data, with a 6-dimension score, bull/bear analysis, archetype label and percentile rank
-- **Prova**: AI cofounder with persistent memory across sessions, chat, PRD generation, voice and screenshot input
-- **Commitment Gate** (accountability mechanic) and shareable 1080x1080 report cards for organic reach
+[Open-source version](https://github.com/noureldeensalama/personal-agent) · [Full story](https://noursalama.me/#p-nexr)
 
-`Python` `FastAPI` `React` `Supabase` `LLM APIs` · Landing page and admin panel built in-house
+`Rust + Tauri` `Python` `SwiftUI` `whisper.cpp` `openWakeWord` `LLM agents`
 
----
+### 2. FounderDive · Customers, found for you.
+`Live · Founder` · Founder · designed and built solo · 2026–now
 
-### Propelo AI: sales agent for Upwork freelancers
-**[Landing page](https://aipropelo.com)** · **[Web app](https://app.aipropelo.com)** · Admin panel
+Finds people already asking for your product across Reddit and the web, then writes the reply.
 
-Chrome extension detects Upwork job posts, scores the match against the freelancer's profile and generates a tailored proposal. Dashboard for saved proposals and performance tracking. **2,400+ Chrome Web Store installs.** Not currently maintained.
+**72/100** minimum match score to show a post · **6,000+** backend tests · **3,100+** commits
 
-`Chrome Extension (MV3)` `FastAPI` `Supabase` `React` `n8n`
+[founderdive.com](https://founderdive.com) · [Full story](https://noursalama.me/#p-founderdive)
 
----
+`Next.js` `FastAPI` `Supabase` `PostgreSQL` `LLM APIs` `Playwright`
 
-### Odlua: home-chef food sharing marketplace
-**[Google Play](https://play.google.com/store/apps/details?id=com.app.odlua)** · **[App Store](https://apps.apple.com/us/app/odlua/id6758343247)** · Landing page · Admin panel
+### 3. Lammma · Cairo's home kitchens, online.
+`Live · App Store` · Solo · app, backend, ops console, website · 2026
 
-Connects home chefs with customers. Customers: search and filters (category, price, distance, ratings), GPS location, live order tracking, in-app chat. Chefs: dish and inventory management, order accept/reject dashboard, earnings analytics, push notifications. 4 languages.
+A two-sided marketplace built solo: 72 tables, 11 edge functions, live on the App Store.
 
-`Flutter` `BLoC` `Clean Architecture` `Firebase (Auth, Firestore, Storage, FCM)` `Google Maps`
+**72** database tables · **11** edge functions · **4 taps** to a first order
 
----
+[App Store](https://apps.apple.com/eg/app/lammma-homemade-food-cairo/id6839328160) · [Full story](https://noursalama.me/#p-lammma)
 
-### Lammma: home-chef food marketplace (Egypt)
-Landing page · Admin panel · Status: built, development paused
+`Flutter` `BLoC` `Supabase` `PostgreSQL` `Realtime` `Astro`
 
-Second-generation marketplace for home chefs: 18-table PostgreSQL schema, chef analytics dashboard, realtime chat via Supabase Realtime.
+### 4. Carwell · Your car, alive.
+`In Development` · Solo · design, app, backend · 2026
 
-`Flutter` `BLoC` `Supabase` `PostgreSQL`
+A live health score for every part of your car, with 4,350 tests behind it.
 
----
+**4,350** Flutter tests passing · **24** angles every tap zone is tested at
 
-### Drippy: AI stylist for iOS
-Landing page · Admin panel · Status: final testing, App Store submission pending
+[Full story](https://noursalama.me/#p-carwell)
 
-Rates outfits and builds new ones from the clothes the user already owns.
+`Flutter` `Supabase` `Deno` `RevenueCat` `fastlane`
 
----
+### 5. Drippy · Your AI stylist.
+`Coming To Ios` · Engineer · built with a partner · 2026
 
-### Pure Path: recovery and self-control app
-**Live on App Store and Google Play** · **[Landing page](https://pure-path.app)** · Admin panel · Built end to end for a client
+Scores your fit from one selfie and styles outfits from the clothes you already own.
 
-Clean-day streaks with milestones, habit tracker, journey calendar, reminders, native iOS home screen widget, English and Arabic with full RTL. Offline-first with Hive; personal notes are encrypted and never transmitted. Firebase for optional backup, auth and crash reporting. RevenueCat subscriptions. I handled release signing, store submission and bilingual store listings.
+**400+** tests
 
-`Flutter` `Riverpod` `Clean Architecture` `Hive` `Firebase` `RevenueCat`
+[Full story](https://noursalama.me/#p-drippy)
 
----
+`Flutter` `Riverpod` `Supabase` `Vision AI` `RevenueCat`
 
-### 4Ever Young: medical spa app (UK client)
-**[Google Play](https://play.google.com/store/apps/details?id=com.nsalama.for_ever_young)** · **[App Store](https://apps.apple.com/us/app/4ever-young/id6743054084)**
+### 6. ShipCheck · Find what your app leaks.
+`Open Source` · Solo · 2026
 
-Service catalogue, appointment booking, branch finder with location services, dark mode, luxury brand styling. The client's legacy backend was unstable and had no mobile API, so I built a custom communication layer and restructured the booking flow for speed and reliability.
+An MCP security scanner for AI-built apps: 101 noisy findings tuned down to 17 real ones.
 
-`Flutter` `REST integration` `Location services`
+**101 → 17** findings on a 100k-line repo, 0 confirmed false
 
-<details>
-<summary><b>Earlier apps</b></summary>
+[GitHub](https://github.com/noureldeensalama/shipcheck) · [Full story](https://noursalama.me/#p-shipcheck)
 
-- **UniCal**: global holiday and event tracker with search, favorites, countdowns, dark/light mode
-- **Newzy**: real-time news app with API integration and themes
-- **SkyCast**: weather app with live conditions, 7-day forecast, GPS and manual location
-- **Task Flow**: Pomodoro timer with task management and notifications
+`TypeScript` `MCP` `Claude Code`
 
-All Flutter.
-</details>
+### 7. Pure Path · Quit bad habits, privately.
+`Live · App Store · Client` · Client project · built end to end · 2026
 
----
+An offline-first recovery app with encrypted notes and a home-screen widget, live on the App Store.
 
-## Stack
+**3** languages · **800+** tests
 
-| | |
-|---|---|
-| **Mobile** | Flutter, Dart, BLoC, Riverpod, Go Router, Clean Architecture |
-| **Backend** | Python, FastAPI, Supabase, PostgreSQL, Firebase |
-| **Web** | React, Chrome Extensions (MV3) |
-| **AI & automation** | OpenAI API, Claude API, Claude Code, MCP, n8n |
-| **Delivery** | App Store and Google Play release pipelines, RevenueCat, ASO, GitHub |
+[App Store](https://apps.apple.com/us/app/pure-path-quit-bad-habits/id6762467601) · [pure-path.app](https://pure-path.app) · [Full story](https://noursalama.me/#p-purepath)
+
+`Flutter` `Riverpod` `Hive` `Firebase` `RevenueCat`
+
+### 8. Propelo AI · An AI sales agent for Upwork.
+`Retired` · Solo · extension, web app, landing page · 2026
+
+A Chrome extension that scores every Upwork job and writes the proposal for it.
+
+[aipropelo.com](https://aipropelo.com) · [Web app](https://app.aipropelo.com) · [Full story](https://noursalama.me/#p-propelo)
+
+`Chrome Extension MV3` `Next.js` `Firebase` `Upstash Redis` `OpenAI` `Claude`
 
 ---
 
-## Education and credentials
+## Also shipped
 
-BSc Computer Science (AI focus), University of Hertfordshire
+| | Project | What it is | Stack | Year |
+|---|---|---|---|---|
+| 9 | **[Odlua](https://play.google.com/store/apps/details?id=com.app.odlua)** | Homemade food between neighbours. | Flutter, BLoC, Firebase | 2025–2026 |
+| 10 | **[SkyCast](https://github.com/noureldeensalama/skycast)** | Weather, seven days out. | Flutter, Dart, REST APIs | 2025 |
+| 11 | **[Newzy](https://github.com/noureldeensalama/newzy)** | Live news, themed. | Flutter, Dart, REST APIs | 2025 |
+| 12 | **[Task Flow](https://github.com/noureldeensalama/Task-Flow)** | Focus, in Pomodoros. | Flutter, Dart | 2025 |
+| 13 | **UniCal** | Every holiday, counted down. | Flutter, Dart | 2025 |
+
+---
+
+## Credentials
 
 - Claude Code in Action, Anthropic (2026) · [verify](https://verify.skilljar.com/c/higkpba9puvu)
 - Claude with the Anthropic API, Anthropic (2026) · [verify](https://verify.skilljar.com/c/hmnhg4prtfnw)
 - Fundamentals of Deep Learning, NVIDIA (2025) · [verify](https://learn.nvidia.com/certificates?id=VtLbozhITKawqQEjzo4ZCg)
-- Flutter and Dart to Android and iOS apps, Udemy (2025) · [verify](https://www.udemy.com/certificate/UC-f3343173-c7f4-4dc2-bb6a-cbf511a27f75/)
-- Android Development Track, Udacity (2023)
+- Machine Learning & AI Foundations, Udemy (2025) · [verify](https://www.udemy.com/certificate/UC-f70d5d28-ca7b-4f24-80e6-84a59d4e1cc3/)
+- Build with AI: Creating a SaaS MVP in One Day, LinkedIn Learning (2025)
 - Build AI Agents and Automate Workflows with n8n, LinkedIn Learning (2025)
+- The Complete Flutter & Dart Development Course, Udemy (2025) · [verify](https://www.udemy.com/certificate/UC-39ef214a-34e7-4798-9732-e96893b9cab9/)
+- Learn Flutter and Dart to create Android and iOS apps, Udemy (2025) · [verify](https://www.udemy.com/certificate/UC-f3343173-c7f4-4dc2-bb6a-cbf511a27f75/)
+- Android Development Track, Udacity · 1 Million Arab Coders (2021)
+- Sales Strategy: How to Effectively Sell Your Product, LinkedIn Learning (2025)
+- Online Business Mastery: Sell Your Digital Products, Udemy (2025) · [verify](https://www.udemy.com/certificate/UC-3a710c56-e418-4d5d-b57e-4206b9c9da6f/)
 
 ---
 
-## Work with me
+## Contact
 
-Open to freelance projects and long-term contracts. Send a short description of what you need to
-**[noureldeensalama2008@gmail.com](mailto:noureldeensalama2008@gmail.com)** or message me on [LinkedIn](https://www.linkedin.com/in/noureldeensalama).
+**[noureldeensalama2008@gmail.com](mailto:noureldeensalama2008@gmail.com)** · [LinkedIn](https://www.linkedin.com/in/noureldeensalama) · [X](https://x.com/n0ur_salama) · [CV](https://noursalama.me/cv) · [Portfolio](https://noursalama.me)
+
+<sub>This README is generated from the same source as [noursalama.me](https://noursalama.me).</sub>
