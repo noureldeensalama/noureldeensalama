@@ -57,13 +57,13 @@ A two-sided marketplace built solo: 72 tables, 11 edge functions, live on the Ap
 `Flutter` `BLoC` `Supabase` `PostgreSQL` `Realtime` `Astro`
 
 ### 4. Carwell · Your car, alive.
-`In Development` · Solo · design, app, backend · 2026
+`Live · App Store` · Solo · design, app, backend · 2026
 
 A live health score for every part of your car, with 4,350 tests behind it.
 
 **4,350** Flutter tests passing · **24** angles every tap zone is tested at
 
-[Full story](https://noursalama.me/#p-carwell)
+[App Store](https://apps.apple.com/app/carwell-car-health-gas/id6844321744) · [Full story](https://noursalama.me/#p-carwell)
 
 `Flutter` `Supabase` `Deno` `RevenueCat` `fastlane`
 
